@@ -1,0 +1,19 @@
+# Environment & Secrets
+.env
+.env.*
+
+# Maven Build Output
+target/
+
+# SQLite Local Analytics Database
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# IDE & OS Files
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
